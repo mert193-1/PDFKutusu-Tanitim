@@ -12,10 +12,9 @@ I’m a student in Türkiye, and I built PDF Kutusu to make everyday document ta
 - **Handle everyday PDF tasks in one place.** Add password protection, remove standard document metadata, or place a visible signature image on a page.
 - **Work on your phone or computer.** The homepage is available in Turkish and English.
 
-## Try a tool or guide
+## Try a tool
 
 - [Compress a PDF](https://pdfkutusu.com.tr/pdf-sikistir)
 - [Extract Turkish text with OCR](https://pdfkutusu.com.tr/pdf-ocr)
-- [Guide to preparing PDFs for Türkiye’s e-Devlet portal](https://pdfkutusu.com.tr/e-devlet-pdf-kucultme)
 
 Have feedback? Use the [contact page](https://pdfkutusu.com.tr/iletisim).
